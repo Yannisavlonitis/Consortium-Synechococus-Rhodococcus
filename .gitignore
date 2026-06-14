@@ -1,0 +1,6 @@
+*:Zone.Identifier
+
+# Archivos CSV generados por el pipeline
+*.csv
+
+
