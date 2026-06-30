@@ -35392,8 +35392,8 @@
 "metabolites":{
 "no3_e":-1.0
 },
-"lower_bound":-0.088,
-"upper_bound":-0.088,
+"lower_bound":-0.132,
+"upper_bound":-0.132,
 "gene_reaction_rule":"",
 "annotation":{
 "bigg.reaction":"EX_no3_e",
@@ -46613,8 +46613,8 @@
 "metabolites":{
 "sucr_e":-1.0
 },
-"lower_bound":0.0151,
-"upper_bound":0.0151,
+"lower_bound":0.0274,
+"upper_bound":0.0274,
 "gene_reaction_rule":""
 }
 ],

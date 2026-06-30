@@ -21181,7 +21181,7 @@
 "pi_c":30.0
 },
 "lower_bound":0,
-"upper_bound":0.0173,
+"upper_bound":0.0295,
 "gene_reaction_rule":"",
 "objective_coefficient":1.0,
 "annotation":{
@@ -30933,8 +30933,8 @@
 "metabolites":{
 "nh4_e":-1.0
 },
-"lower_bound":-0.0031,
-"upper_bound":1000.0,
+"lower_bound":-1000,
+"upper_bound":1000,
 "gene_reaction_rule":"",
 "annotation":{
 "bigg.reaction":"EX_nh4_e",
@@ -35392,8 +35392,8 @@
 "metabolites":{
 "no3_e":-1.0
 },
-"lower_bound":-1.76,
-"upper_bound":1000.0,
+"lower_bound":-0.018,
+"upper_bound":-0.018,
 "gene_reaction_rule":"",
 "annotation":{
 "bigg.reaction":"EX_no3_e",
@@ -46613,8 +46613,8 @@
 "metabolites":{
 "sucr_e":-1.0
 },
-"lower_bound":0.0146,
-"upper_bound":0.0146,
+"lower_bound":0.0412,
+"upper_bound":0.0412,
 "gene_reaction_rule":""
 }
 ],

@@ -21198,8 +21198,8 @@
 "glu__L_c":1.0,
 "orn_c":-1.0
 },
-"lower_bound":-1000.0,
-"upper_bound":1000.0,
+"lower_bound":0,
+"upper_bound":0,
 "gene_reaction_rule":"Synpcc7942_0034",
 "annotation":{
 "bigg.reaction":"ORNTA",
@@ -21699,8 +21699,8 @@
 "orn_c":-1.0,
 "ptrc_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS03625",
 "annotation":{
 "bigg.reaction":"ORNDC",
@@ -23820,8 +23820,8 @@
 "ppi_c":1.0,
 "prpp_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":-1000.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS01045",
 "annotation":{
 "bigg.reaction":"NMNS",
@@ -23849,8 +23849,8 @@
 "pi_c":-1.0,
 "ppi_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":-1000.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS08000",
 "annotation":{
 "bigg.reaction":"PPK",
@@ -24015,8 +24015,8 @@
 "h_c":-1.0,
 "nh4_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS03695",
 "annotation":{
 "bigg.reaction":"DCTPD",
@@ -24140,8 +24140,8 @@
 "h_c":-1.0,
 "ppi_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS10650",
 "annotation":{
 "bigg.reaction":"G1PTT",
@@ -24342,8 +24342,8 @@
 "pre5_c":-1.0,
 "pre6a_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS00965",
 "annotation":{
 "bigg.reaction":"R05219",
@@ -24463,8 +24463,8 @@
 "ppi_c":1.0,
 "prpp_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":-1000.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS01045",
 "annotation":{
 "bigg.reaction":"NAMNPP",
@@ -24667,8 +24667,8 @@
 "nadh_c":1.0,
 "nh4_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":-1000.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS08945",
 "annotation":{
 "bigg.reaction":"GLYDHDA",
@@ -24757,8 +24757,8 @@
 "zn2_c":1.0,
 "zn2_p":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":-1000.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"(SYNPCC7942_RS06730 and SYNPCC7942_RS06735 and SYNPCC7942_RS06740) or (SYNPCC7942_RS13075 and SYNPCC7942_RS13080 and SYNPCC7942_RS13085)",
 "annotation":{
 "bigg.reaction":"ZNabcpp",
@@ -25142,8 +25142,8 @@
 "h_c":1.0,
 "rdmbzi_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS02320",
 "annotation":{
 "bigg.reaction":"ADOCBLS",
@@ -25333,8 +25333,8 @@
 "h_c":1.0,
 "pi_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS07370",
 "annotation":{
 "bigg.reaction":"ADCPS2",
@@ -25753,8 +25753,8 @@
 "pser__L_c":-1.0,
 "ser__L_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS02470",
 "annotation":{
 "bigg.reaction":"PSP_L",
@@ -26068,8 +26068,8 @@
 "nadh_c":1.0,
 "pyr_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":-1000.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS06885",
 "annotation":{
 "bigg.reaction":"LDH_D",
@@ -26378,8 +26378,8 @@
 "mi3p__D_c":-1.0,
 "pi_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS13150",
 "annotation":{
 "bigg.reaction":"MI3PP",
@@ -26735,8 +26735,8 @@
 "h_c":1.0,
 "thf_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS05175",
 "annotation":{
 "bigg.reaction":"FTHFD",
@@ -27122,8 +27122,8 @@
 "spmd_c":1.0,
 "spmd_p":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS11515",
 "annotation":{
 "bigg.reaction":"SPMDabcpp",
@@ -27189,8 +27189,8 @@
 "nac_c":1.0,
 "nicrnt_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS11525",
 "annotation":{
 "bigg.reaction":"NNDMBRT",
@@ -27481,8 +27481,8 @@
 "nicrnt_c":1.0,
 "nmn_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS01425",
 "annotation":{
 "bigg.reaction":"NMNDA",
@@ -27512,8 +27512,8 @@
 "h_c":1.0,
 "pi_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS05555",
 "annotation":{
 "bigg.reaction":"CA2abcpp",
@@ -27543,8 +27543,8 @@
 "glu__L_c":-1.0,
 "orn_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS09615",
 "annotation":{
 "bigg.reaction":"ORNTAC",
@@ -27638,8 +27638,8 @@
 "iasp_c":1.0,
 "o2_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS09540",
 "annotation":{
 "bigg.reaction":"ASPO6",
@@ -27883,8 +27883,8 @@
 "glx_c":1.0,
 "pyr_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS00090",
 "annotation":{
 "bigg.reaction":"DDPGA",
@@ -28143,8 +28143,8 @@
 "pre4_c":-1.0,
 "pre5_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS06300",
 "annotation":{
 "bigg.reaction":"PC11M",
@@ -28324,8 +28324,8 @@
 "h_c":1.0,
 "pi_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS01255 and SYNPCC7942_RS01260 and SYNPCC7942_RS01265 and SYNPCC7942_RS01270",
 "annotation":{
 "bigg.reaction":"ARGabcpp",
@@ -28587,8 +28587,8 @@
 "nh4_c":1.0,
 "pyr_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":-1000.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS08945",
 "annotation":{
 "bigg.reaction":"ALAD_L",
@@ -29177,8 +29177,8 @@
 "nh4_c":1.0,
 "oaa_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS09540",
 "annotation":{
 "bigg.reaction":"ASPOb",
@@ -29284,8 +29284,8 @@
 "mn2_p":-1.0,
 "pi_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"(SYNPCC7942_RS06730 and SYNPCC7942_RS06735 and SYNPCC7942_RS06740) or (SYNPCC7942_RS13075 and SYNPCC7942_RS13080 and SYNPCC7942_RS13085)",
 "annotation":{
 "bigg.reaction":"MNabc_1",
@@ -29643,8 +29643,8 @@
 "met__L_c":2.0,
 "pppg9_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":0.0,
 "gene_reaction_rule":"SYNPCC7942_RS12105",
 "annotation":{
 "bigg.reaction":"CPPPGO2",
@@ -29958,8 +29958,8 @@
 "h_c":1.0,
 "pi_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS03015",
 "annotation":{
 "bigg.reaction":"GART",
@@ -30040,8 +30040,8 @@
 "pre6b_c":-1.0,
 "pre8_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS09385",
 "annotation":{
 "bigg.reaction":"PC6YM_1",
@@ -31181,8 +31181,8 @@
 "nadp_c":1.0,
 "nadph_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS10440",
 "annotation":{
 "bigg.reaction":"HPROb",
@@ -31438,8 +31438,8 @@
 "ptrc_c":1.0,
 "ptrc_p":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS11515",
 "annotation":{
 "bigg.reaction":"PTRCabcpp",
@@ -31533,8 +31533,8 @@
 "h2o_c":-1.0,
 "orn_c":1.0
 },
-"lower_bound":-1000.0,
-"upper_bound":1000.0,
+"lower_bound":0,
+"upper_bound":0,
 "gene_reaction_rule":"SYNPCC7942_RS01305 or Synpcc7942_1971",
 "annotation":{
 "bigg.reaction":"ACODA",
@@ -31686,8 +31686,8 @@
 "k_p":-1.0,
 "pi_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS08505 and SYNPCC7942_RS08510 and SYNPCC7942_RS08515 and SYNPCC7942_RS08800",
 "annotation":{
 "bigg.reaction":"Kabcpp",
@@ -31726,8 +31726,8 @@
 "nadp_c":1.0,
 "nadph_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS10640",
 "annotation":{
 "bigg.reaction":"TDPDRR",
@@ -31781,8 +31781,8 @@
 "dtdpglu_c":-1.0,
 "h2o_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS10645",
 "annotation":{
 "bigg.reaction":"TDPGDH",
@@ -32004,8 +32004,8 @@
 "glu5p_c":1.0,
 "glu__L_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS11160",
 "annotation":{
 "bigg.reaction":"GLU5K",
@@ -32287,8 +32287,8 @@
 "h_c":1.0,
 "uppg3_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS01380",
 "annotation":{
 "bigg.reaction":"UPP3MT",
@@ -32436,8 +32436,8 @@
 "h2o2_c":-1.0,
 "h2o_c":2.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS06220",
 "annotation":{
 "bigg.reaction":"GTHPi",
@@ -32863,8 +32863,8 @@
 "dtdp4d6dg_c":-1.0,
 "dtdp4d6dm_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS10635 or SYNPCC7942_RS00290",
 "annotation":{
 "bigg.reaction":"TDPDRE",
@@ -33019,8 +33019,8 @@
 "hco3_p":-1.0,
 "pi_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS07605 and SYNPCC7942_RS07610 and SYNPCC7942_RS07615 and SYNPCC7942_RS07620",
 "annotation":{
 "bigg.reaction":"BCT1_syn",
@@ -33453,8 +33453,8 @@
 "h_c":4.0,
 "pi_c":4.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS01070",
 "annotation":{
 "bigg.reaction":"ADCYRS",
@@ -33558,8 +33558,8 @@
 "gthrd_c":-1.0,
 "h2o_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS00940 or SYNPCC7942_RS13430",
 "annotation":{
 "bigg.reaction":"GTHRDH_syn",
@@ -33640,8 +33640,8 @@
 "pre6a_c":1.0,
 "pre6b_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":-1000.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS00110",
 "annotation":{
 "bigg.reaction":"PC6AR_1",
@@ -33870,8 +33870,8 @@
 "mobd_p":-1.0,
 "pi_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS07820 and SYNPCC7942_RS07825 and SYNPCC7942_RS07830",
 "annotation":{
 "bigg.reaction":"MOBDabcpp",
@@ -33969,8 +33969,8 @@
 "nadp_c":1.0,
 "nadph_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":-1000.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS08215 and SYNPCC7942_RS08220 and SYNPCC7942_RS08225",
 "annotation":{
 "bigg.reaction":"NADTRHD",
@@ -34886,8 +34886,8 @@
 "glu__L_c":-1.0,
 "h_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS09615",
 "annotation":{
 "bigg.reaction":"ACGS",
@@ -35392,8 +35392,8 @@
 "metabolites":{
 "no3_e":-1.0
 },
-"lower_bound":-1000,
-"upper_bound":1000,
+"lower_bound":-1.76,
+"upper_bound":1000.0,
 "gene_reaction_rule":"",
 "annotation":{
 "bigg.reaction":"EX_no3_e",
@@ -35882,8 +35882,8 @@
 "glc__D_c":-1.0,
 "h_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS01125",
 "annotation":{
 "bigg.reaction":"HEX1",
@@ -36342,8 +36342,8 @@
 "h_c":-1.0,
 "thrp_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS05685",
 "annotation":{
 "bigg.reaction":"THRPDC",
@@ -36973,8 +36973,8 @@
 "no2_c":1.0,
 "no3_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS06330",
 "annotation":{
 "bigg.reaction":"NTRARf2",
@@ -37019,8 +37019,8 @@
 "h2o_c":-1.0,
 "nh4_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS05655",
 "annotation":{
 "bigg.reaction":"G6PDA",
@@ -37092,8 +37092,8 @@
 "nadh_c":1.0,
 "pyr_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS05480 and SYNPCC7942_RS06135 and SYNPCC7942_RS00725 and SYNPCC7942_RS09865",
 "annotation":{
 "bigg.reaction":"PDH",
@@ -38687,8 +38687,8 @@
 "preq1_c":-1.0,
 "preqtrna_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS02325",
 "annotation":{
 "bigg.reaction":"QUERT",
@@ -40542,8 +40542,8 @@
 "udpglcur_c":-1.0,
 "udpxyl_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS05885",
 "annotation":{
 "bigg.reaction":"UDPGLDC",
@@ -41021,8 +41021,8 @@
 "btnCCP_c":1.0,
 "h_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS01760",
 "annotation":{
 "bigg.reaction":"BTNPL2",
@@ -41037,8 +41037,8 @@
 "lipamp_c":-1.0,
 "lipopb_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS07220",
 "annotation":{
 "bigg.reaction":"LIPAMPL_1",
@@ -41073,8 +41073,8 @@
 "lipoate_c":-1.0,
 "ppi_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS07220",
 "annotation":{
 "bigg.reaction":"LIPATPT_1",
@@ -41427,8 +41427,8 @@
 "nadph_c":-1.0,
 "quetrna_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS02695",
 "annotation":{
 "bigg.reaction":"EPXQR",
@@ -41591,8 +41591,8 @@
 "udpg_c":-1.0,
 "udpglcur_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS05000",
 "annotation":{
 "bigg.reaction":"UDPGD",
@@ -42044,8 +42044,8 @@
 "glu__L_c":1.0,
 "h2o_c":-1.0
 },
-"lower_bound":0.0,
-"upper_bound":1000.0,
+"lower_bound":0,
+"upper_bound":0,
 "gene_reaction_rule":"Synpcc7942_1971",
 "annotation":{
 "bigg.reaction":"LALGP",
@@ -42852,8 +42852,8 @@
 "anhgm4p_p":2.0,
 "murein4p4p_p":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS02000",
 "annotation":{
 "bigg.reaction":"MLTGY1pp",
@@ -42871,8 +42871,8 @@
 "phycy_c":1.0,
 "phycy_exc_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS01655 and SYNPCC7942_RS01660 and SYNPCC7942_RS01665 and SYNPCC7942_RS01670 and SYNPCC7942_RS05370 and SYNPCC7942_RS05375 and SYNPCC7942_RS05395 and SYNPCC7942_RS05400 and SYNPCC7942_RS05410 and SYNPCC7942_RS05380 and SYNPCC7942_RS05385 and SYNPCC7942_RS10300 and SYNPCC7942_RS05390",
 "annotation":{
 "bigg.reaction":"ETCPC",
@@ -42924,8 +42924,8 @@
 "anhgm4p_p":1.0,
 "murein4p3p_p":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS02000",
 "annotation":{
 "bigg.reaction":"MLTGY2pp",
@@ -42941,8 +42941,8 @@
 "anhgm3p_p":2.0,
 "murein3p3p_p":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS02000",
 "annotation":{
 "bigg.reaction":"MLTGY3pp",
@@ -42959,8 +42959,8 @@
 "murein4px4p4p_p":-1.0,
 "murein4px4p_p":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS02000",
 "annotation":{
 "bigg.reaction":"MLTGY4pp",
@@ -42978,8 +42978,8 @@
 "anhgm_c":1.0,
 "h2o_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS11990",
 "annotation":{
 "bigg.reaction":"AGM4PA",
@@ -43309,8 +43309,8 @@
 "anhm_c":1.0,
 "h2o_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS11990",
 "annotation":{
 "bigg.reaction":"AM3PA",
@@ -43328,8 +43328,8 @@
 "anhm_c":1.0,
 "h2o_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS11990",
 "annotation":{
 "bigg.reaction":"AM4PA",
@@ -43411,8 +43411,8 @@
 "anhgm_p":1.0,
 "h2o_p":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS10825",
 "annotation":{
 "bigg.reaction":"AGM3PApp",
@@ -43430,8 +43430,8 @@
 "anhgm_p":1.0,
 "h2o_p":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS10825",
 "annotation":{
 "bigg.reaction":"AGM4PApp",
@@ -43858,8 +43858,8 @@
 "LalaDglu_c":-1.0,
 "LalaLglu_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":-1000.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS12060",
 "annotation":{
 "bigg.reaction":"ALAGLUE",
@@ -43909,8 +43909,8 @@
 "h_c":1.0,
 "pi_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS11355 and SYNPCC7942_RS04250 and SYNPCC7942_RS05995 and SYNPCC7942_RS02275 and SYNPCC7942_RS04245 and SYNPCC7942_RS06675",
 "annotation":{
 "bigg.reaction":"ALAALAabcpp",
@@ -44130,8 +44130,8 @@
 "h_c":1.0,
 "pi_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS11355 and SYNPCC7942_RS04250 and SYNPCC7942_RS05995 and SYNPCC7942_RS02275 and SYNPCC7942_RS04245 and SYNPCC7942_RS06675",
 "annotation":{
 "bigg.reaction":"4PEPTabcpp",
@@ -44299,8 +44299,8 @@
 "h_c":1.0,
 "pi_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS11355 and SYNPCC7942_RS04250 and SYNPCC7942_RS05995 and SYNPCC7942_RS02275 and SYNPCC7942_RS04245 and SYNPCC7942_RS06675",
 "annotation":{
 "bigg.reaction":"DALAabcpp",
@@ -44343,8 +44343,8 @@
 "dczcaro_c":1.0,
 "tczcaro_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS10035",
 "annotation":{
 "bigg.reaction":"ZISO",
@@ -44613,8 +44613,8 @@
 "leu__L_p":-1.0,
 "pi_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS04215 and SYNPCC7942_RS09440 and SYNPCC7942_RS09600 and SYNPCC7942_RS09605 and SYNPCC7942_RS11065",
 "annotation":{
 "bigg.reaction":"LEUabcpp",
@@ -44800,8 +44800,8 @@
 "phphbda_c":-1.0,
 "rcc_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS11000",
 "annotation":{
 "bigg.reaction":"PHEOX_1",
@@ -45147,8 +45147,8 @@
 "iasp_c":1.0,
 "succ_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS09540",
 "annotation":{
 "bigg.reaction":"ASPO5",
@@ -45483,8 +45483,8 @@
 "pq_um":-1.0,
 "pqh2_um":1.0
 },
-"lower_bound":0.0,
-"upper_bound":1000.0,
+"lower_bound":0,
+"upper_bound":0,
 "gene_reaction_rule":"SYNPCC7942_RS06865 and SYNPCC7942_RS07240 and SYNPCC7942_RS06045 and SYNPCC7942_RS06880 and SYNPCC7942_RS06875 and SYNPCC7942_RS08870 and SYNPCC7942_RS06870 and SYNPCC7942_RS06055 and SYNPCC7942_RS06050 and Synpcc7942_0413 and SYNPCC7942_RS11345 and SYNPCC7942_RS10050 and SYNPCC7942_RS12620 and SYNPCC7942_RS13830 and SYNPCC7942_RS09675 and SYNPCC7942_RS05670 and Synpcc7942_0668 and Synpcc7942_0491 and SYNPCC7942_RS07360 and SYNPCC7942_RS10025",
 "annotation":{
 "bigg.reaction":"NDH_1_1_um",
@@ -45601,8 +45601,8 @@
 "cgly_c":1.0,
 "gthrd_c":-1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS05810",
 "annotation":{
 "bigg.reaction":"GGCLUT2",
@@ -45668,8 +45668,8 @@
 "h_c":1.0,
 "pi_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS12145",
 "annotation":{
 "bigg.reaction":"OPAH",
@@ -45715,8 +45715,8 @@
 "atp_c":-1.0,
 "h_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS10700",
 "annotation":{
 "bigg.reaction":"ACGAMK",
@@ -46032,8 +46032,8 @@
 "h_c":-1.0,
 "h_p":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS08050 and SYNPCC7942_RS08110 and SYNPCC7942_RS06440",
 "annotation":{
 "bigg.reaction":"CLt3_1pp",
@@ -46226,8 +46226,8 @@
 "h_c":1.0,
 "pi_c":1.0
 },
-"lower_bound":0,
-"upper_bound":0,
+"lower_bound":0.0,
+"upper_bound":1000.0,
 "gene_reaction_rule":"SYNPCC7942_RS01255 and SYNPCC7942_RS01260 and SYNPCC7942_RS01265 and SYNPCC7942_RS01270",
 "annotation":{
 "bigg.reaction":"GLNabcpp",
@@ -46613,8 +46613,8 @@
 "metabolites":{
 "sucr_e":-1.0
 },
-"lower_bound":0.019,
-"upper_bound":0.019,
+"lower_bound":0.0275,
+"upper_bound":0.0275,
 "gene_reaction_rule":""
 }
 ],

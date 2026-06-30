@@ -46613,8 +46613,8 @@
 "metabolites":{
 "sucr_e":-1.0
 },
-"lower_bound":0.014,
-"upper_bound":0.014,
+"lower_bound":0.0362,
+"upper_bound":0.0362,
 "gene_reaction_rule":""
 }
 ],

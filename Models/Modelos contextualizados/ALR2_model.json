@@ -21181,7 +21181,7 @@
 "pi_c":30.0
 },
 "lower_bound":0,
-"upper_bound":0.0133,
+"upper_bound":0.005,
 "gene_reaction_rule":"",
 "objective_coefficient":1.0,
 "annotation":{
@@ -46613,8 +46613,8 @@
 "metabolites":{
 "sucr_e":-1.0
 },
-"lower_bound":0.019,
-"upper_bound":0.019,
+"lower_bound":0.0093,
+"upper_bound":0.0093,
 "gene_reaction_rule":""
 }
 ],
